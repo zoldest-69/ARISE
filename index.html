@@ -2,9 +2,9 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Proyecto ARISE</title>
-<meta name="claude:search" content="Proyecto ARISE: reto diario con la rutina de Saitama: flexiones, abdominales, sentadillas y 60 minutos de cardio en casa. Se anota el avance de cada día y se ve la racha y el historial. Tracker de ejercicio.">
+<meta name="claude:search" content="Proyecto ARISE: reto diario con la rutina de Saitama: flexiones, abdominales, sentadillas y 15 minutos de saltos de tijera. Se anota el avance de cada día y se ve la racha y el historial. Tracker de ejercicio.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;700&display=swap">
-<link rel="stylesheet" href="estilos.css?v=2"></head><body><main>
+<link rel="stylesheet" href="estilos.css?v=3"></head><body><main>
 <h1>[ Sistema: Misión diaria ]</h1><p class="sub">Proyecto ARISE</p><small id="st" role="status">Cargando…</small>
 <div id="t-mision">
 <section class="perfil"><div class="top"><b>Cazador: ESTRADA | <span id="nivel">Nivel 1</span></b><span class="chip">Rango <span id="rango">E</span></span></div>
@@ -21,7 +21,7 @@
 <path class="linea" d="M92 86 H110 L138 112"/><g class="ranura" data-i="f"><rect x="6" y="40" width="80" height="80" rx="4"/><text x="46" y="80" class="ico" id="ef"></text><text x="46" y="108" id="vf">0%</text><text x="46" y="135">FLEXIONES</text></g>
 <path class="linea" d="M268 136 H244 L172 158"/><g class="ranura" data-i="a"><rect x="254" y="90" width="80" height="80" rx="4"/><text x="294" y="130" class="ico" id="ea"></text><text x="294" y="158" id="va">0%</text><text x="294" y="185">ABDOMINALES</text></g>
 <path class="linea" d="M92 244 H110 L142 262"/><g class="ranura" data-i="s"><rect x="6" y="218" width="80" height="80" rx="4"/><text x="46" y="258" class="ico" id="es"></text><text x="46" y="286" id="vs">0%</text><text x="46" y="313">SENTADILLAS</text></g>
-<path class="linea" d="M268 322 H240 L188 332"/><g class="ranura" data-i="c"><rect x="254" y="276" width="80" height="80" rx="4"/><text x="294" y="316" class="ico" id="ec"></text><text x="294" y="344" id="vc">0%</text><text x="294" y="371">CARDIO</text></g>
+<path class="linea" d="M268 322 H240 L188 332"/><g class="ranura" data-i="c"><rect x="254" y="276" width="80" height="80" rx="4"/><text x="294" y="316" class="ico" id="ec"></text><text x="294" y="344" id="vc">0%</text><text x="294" y="371">SALTOS</text></g>
 </svg></section>
 <section><h2>Misión de entrenamiento</h2><form id="fm" class="f"></form></section>
 <section class="reloj">Tiempo restante: <b id="reloj">--:--:--</b></section>
@@ -30,10 +30,10 @@
 <button class="p" id="go" disabled>[ Registrar avance ]</button>
 </div>
 <div id="t-estado" hidden>
-<section><h2>Estadísticas</h2><div class="g"><div><b id="str">10</b><small>Fuerza</small></div><div><b id="vit">10</b><small>Vitalidad</small></div><div><b id="agi">10</b><small>Agilidad</small></div><div><b id="rc">0</b><small>Racha</small></div><div><b id="tt">0</b><small>Días completos</small></div><div><b id="km">0</b><small>Min de cardio</small></div></div></section>
+<section><h2>Estadísticas</h2><div class="g"><div><b id="str">10</b><small>Fuerza</small></div><div><b id="vit">10</b><small>Vitalidad</small></div><div><b id="agi">10</b><small>Agilidad</small></div><div><b id="rc">0</b><small>Racha</small></div><div><b id="tt">0</b><small>Días completos</small></div><div><b id="km">0</b><small>Min de saltos</small></div></div></section>
 </div>
 <div id="t-registro" hidden><section><h2>Todo el año</h2><div id="cal"></div></section><section><h2>Registro</h2><ul id="h"></ul></section></div>
 <nav><button data-t="mision" class="on">Misión</button><button data-t="estado">Estadísticas</button><button data-t="registro">Historial</button></nav></main>
 <div id="aviso" hidden><div><h2>Misión completada</h2><p>Has ganado 100 XP</p><button class="p" onclick="this.closest('#aviso').hidden=true">Aceptar</button></div></div>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body></html>

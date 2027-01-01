@@ -1,6 +1,6 @@
 const $=i=>document.getElementById(i),KEY="reto-saitama";
 const ICONO={f:"💪",a:"🔥",s:"🦵",c:"⚡"};
-const EX=[["f","Flexiones",100],["a","Abdominales",100],["s","Sentadillas",100],["c","Cardio en casa (min)",60]];
+const EX=[["f","Flexiones",100],["a","Abdominales",100],["s","Sentadillas",100],["c","Saltos de tijera (min)",15]];
 const iso=x=>x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0");
 let items={},col=null,dirty=false,day=iso(new Date());
 for(const [i,n,g] of EX){const l=document.createElement("label"),c=document.createElement("div"),t=document.createElement("span"),q=document.createElement("b");c.className="titulo";t.id="t"+i;q.id="q"+i;c.append(t,q);l.append(c);
@@ -49,7 +49,7 @@ function pct(){
 function extra(){
  pct();
  const suma=i=>Object.values(items).reduce((t,e)=>t+(e[i]||0),0);
- $("str").textContent=10+Math.floor(suma("f")/100);$("vit").textContent=10+Math.floor((suma("a")+suma("s"))/200);$("agi").textContent=10+Math.floor(suma("c")/60);
+ $("str").textContent=10+Math.floor(suma("f")/100);$("vit").textContent=10+Math.floor((suma("a")+suma("s"))/200);$("agi").textContent=10+Math.floor(suma("c")/15);
  const xp=Math.round(Object.values(items).reduce((t,e)=>t+EX.reduce((a,[i,,g])=>a+Math.min((e[i]||0)/g,1)*25,0),0));
  const niv=Math.floor(xp/300)+1;
  $("nivel").textContent="Nivel "+niv;$("xp").value=xp%300;$("xpt").textContent=(xp%300)+" / 300 XP";
