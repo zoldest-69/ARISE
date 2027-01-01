@@ -5,10 +5,10 @@
 <title>Proyecto ARISE</title>
 <meta name="claude:search" content="Proyecto ARISE: reto diario con la rutina de Saitama: flexiones, abdominales, sentadillas y 15 minutos de saltos de tijera. Se anota el avance de cada día y se ve la racha y el historial. Tracker de ejercicio.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;700&display=swap">
-<link rel="stylesheet" href="estilos.css?v=4"></head><body><main>
+<link rel="stylesheet" href="estilos.css?v=5"></head><body><main>
 <h1>[ Sistema: Misión diaria ]</h1><p class="sub">Proyecto ARISE</p><small id="st" role="status">Cargando…</small>
 <div id="t-mision">
-<section class="perfil"><div class="top"><b>Cazador: ESTRADA | <span id="nivel">Nivel 1</span></b><span class="chip">Rango <span id="rango">E</span></span></div>
+<section class="perfil"><div class="top"><b>Cazador: <span id="quien">?</span> | <span id="nivel">Nivel 1</span></b><span class="chip">Rango <span id="rango">E</span></span></div>
 <progress id="xp" max="300" value="0"></progress><small id="xpt"></small></section>
 <div id="anillo"><div><b id="total">0%</b><small>Misión de hoy</small></div></div>
 <section class="equipo"><h2>Equipamiento</h2><svg viewBox="0 0 340 390" role="img" aria-label="Personaje con el avance de cada ejercicio">
@@ -35,8 +35,13 @@
 <section><h2>Logros</h2><ul id="lg"></ul></section><section><h2>Estadísticas</h2><div class="g"><div><b id="str">10</b><small>Fuerza</small></div><div><b id="vit">10</b><small>Vitalidad</small></div><div><b id="agi">10</b><small>Agilidad</small></div><div><b id="rc">0</b><small>Racha</small></div><div><b id="tt">0</b><small>Días completos</small></div><div><b id="km">0</b><small>Min de saltos</small></div></div></section>
 </div>
 <div id="t-registro" hidden><section><h2>Copia de seguridad</h2><textarea id="bk" rows="3" placeholder="Aquí sale o se pega tu copia"></textarea><button class="p" id="ex" type="button">Exportar</button><button class="p" id="im" type="button">Importar</button><small id="bm"></small></section><section><h2>Todo el año</h2><div id="cal"></div></section><section><h2>Registro</h2><ul id="h"></ul></section></div>
-<nav><button data-t="mision" class="on">Misión</button><button data-t="estado">Estadísticas</button><button data-t="registro">Historial</button></nav></main>
+<div id="t-ranking" hidden><section><h2>Ranking</h2><ul id="rk"></ul><small id="rm"></small></section>
+<section><h2>Tu nombre</h2><input id="nom" maxlength="20" placeholder="Tu apodo de cazador"><button class="p" id="gn" type="button">Guardar nombre</button><small>Tu apodo, nivel, racha y días completos los ve todo el que use la app.</small></section></div>
+<nav><button data-t="mision" class="on">Misión</button><button data-t="estado">Estadísticas</button><button data-t="registro">Historial</button><button data-t="ranking">Ranking</button></nav></main>
 <div id="aviso" hidden><div><h2>Misión completada</h2><p>Has ganado 100 XP</p><button class="p" onclick="this.closest('#aviso').hidden=true">Aceptar</button></div></div>
-<script src="app.js?v=4"></script>
-<script src="extras.js?v=4"></script>
+<script src="app.js?v=5"></script>
+<script src="extras.js?v=5"></script>
+<script src="config.js?v=5"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="ranking.js?v=5"></script>
 </body></html>

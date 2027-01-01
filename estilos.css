@@ -86,3 +86,4 @@ h2{display:table;margin:2px auto 14px;padding:4px 18px;border:1px solid #e6d4ff;
 .crono .p,#ex,#im{margin-top:10px}
 textarea{width:100%;font:inherit;color:var(--tx);background:#0d0519;border:1px solid #b06cff80}
 #cal .desc{border-style:dashed}
+nav{grid-template-columns:repeat(2,1fr)}#gn{margin-top:10px}
