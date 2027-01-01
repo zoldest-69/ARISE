@@ -1,0 +1,49 @@
+:root{color-scheme:dark;--tx:#f4ecff;--mu:#bfa6df;--ac:#b06cff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);background:#0a0414}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--tx);font:500 17px/1.45 Rajdhani,system-ui,sans-serif;background:radial-gradient(circle at 50% 0,#33105c,#0a0414 65%)}
+main{max-width:520px;margin:auto;padding:18px 16px}
+h1,h2,.sub{text-align:center;text-transform:uppercase;letter-spacing:.18em;text-shadow:0 0 10px var(--ac)}
+h1{margin:0;font-size:1.8rem}.sub{margin:0;color:var(--ac);font-size:.8rem}
+h2{font-size:1.05rem;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid #b06cff66}
+#st{display:block;text-align:center}small,label{color:var(--mu);font-size:.9rem}
+section{margin:18px 0;padding:16px;background:#1a0b30d9;border:1px solid var(--ac);box-shadow:0 0 16px #b06cff59,inset 0 0 24px #b06cff26;animation:abrir .5s ease-out}
+@keyframes abrir{from{opacity:0;transform:scaleY(.05)}}
+@media(prefers-reduced-motion:reduce){section{animation:none}}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.g b{display:block;font-size:2.1rem;color:#fff;text-shadow:0 0 12px var(--ac)}
+.f{display:grid;gap:14px}label{display:block;text-transform:uppercase;letter-spacing:.08em;color:var(--tx)}
+input,button{font:inherit;width:100%;color:var(--tx);background:#0d0519;border:1px solid #b06cff80;padding:8px 10px}
+input{margin:4px 0}input:focus,button:focus-visible{outline:2px solid #fff}
+progress{display:block;width:100%;height:8px;appearance:none;border:0;background:#2a1348}
+progress::-webkit-progress-bar{background:#2a1348}
+progress::-webkit-progress-value{background:var(--ac);box-shadow:0 0 8px var(--ac)}
+progress::-moz-progress-bar{background:var(--ac)}
+.p{cursor:pointer;font-weight:700;text-transform:uppercase;letter-spacing:.15em;background:#4b1d85;box-shadow:0 0 12px #b06cff80}
+.p:disabled{opacity:.5}
+ul{list-style:none;margin:0;padding:0}li{padding:8px 0;border-top:1px solid #b06cff33;overflow-wrap:anywhere}
+.perfil{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.perfil b{font-size:1.4rem;text-transform:uppercase}
+#rango{width:72px;height:72px;display:grid;place-items:center;font-size:2.4rem;font-weight:700;border:2px solid var(--ac);box-shadow:0 0 18px var(--ac),inset 0 0 14px var(--ac);text-shadow:0 0 12px var(--ac)}
+.reloj{text-align:center;margin:0 0 12px}.reloj b{color:#fff;font-size:1.3rem}
+label button{cursor:pointer;margin:0 0 8px}
+#cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+#cal span{text-align:center;padding:6px 0;border:1px solid #b06cff40;color:var(--mu)}
+#cal .medio{background:#4b1d85;color:#fff}#cal .ok{background:var(--ac);color:#0a0414;box-shadow:0 0 10px var(--ac)}
+#aviso{position:fixed;inset:0;display:grid;place-items:center;padding:20px;background:#000c}
+#aviso[hidden]{display:none}
+#aviso>div{width:100%;max-width:340px;padding:20px;text-align:center;background:#1a0b30;border:2px solid var(--ac);box-shadow:0 0 30px var(--ac)}
+
+h1{font-size:1.35rem}
+section{position:relative;border-color:#b06cff80;border-radius:6px}
+section::before,section::after{content:"";position:absolute;width:18px;height:18px;border:3px solid #d2a8ff}
+section::before{top:-3px;left:-3px;border-width:3px 0 0 3px}section::after{bottom:-3px;right:-3px;border-width:0 3px 3px 0}
+.perfil{display:block}.top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.chip{border:1px solid var(--ac);padding:0 8px;text-transform:uppercase;font-weight:700}
+#rango{all:unset}
+.f label{border:1px solid #b06cff80;background:#b06cff1a;padding:10px;font-size:.95rem}
+.titulo{display:flex;justify-content:space-between;gap:8px}.titulo b{color:#d2a8ff}
+.reloj{text-align:center;text-transform:uppercase;font-size:1.2rem;font-weight:700}.reloj b{font-size:1.4rem}
+.alerta{border:1px solid #ff5d73;color:#ff9aa8;background:#ff5d731a;padding:8px;text-align:center;font-size:.9rem}
+.premios{font-size:1.8rem}.premios small{display:block}.premios>div{border:1px solid #b06cff80;padding:8px}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:14px}
+nav button{cursor:pointer;text-transform:uppercase;font-size:.85rem}nav .on{background:#4b1d85;box-shadow:0 0 12px #b06cff}
