@@ -82,3 +82,7 @@ h2{display:table;margin:2px auto 14px;padding:4px 18px;border:1px solid #e6d4ff;
 .p,nav button{box-shadow:0 5px 0 #2a0a57,0 8px 16px #000a,inset 0 2px 0 #ffffff55}
 .p:active,nav button:active{transform:translateY(4px);box-shadow:0 1px 0 #2a0a57}
 @media(prefers-reduced-motion:reduce){.heroe{animation:none}}
+.crono{text-align:center}.crono b{display:block;font-family:Orbitron,sans-serif}#cs{font-size:3rem;text-shadow:0 0 14px #b06cff}
+.crono .p,#ex,#im{margin-top:10px}
+textarea{width:100%;font:inherit;color:var(--tx);background:#0d0519;border:1px solid #b06cff80}
+#cal .desc{border-style:dashed}

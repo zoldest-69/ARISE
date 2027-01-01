@@ -1,6 +1,4 @@
 # Proyecto ARISE
 
-Registro diario: 100 flexiones, 100 abdominales, 100 sentadillas y 10 km.
-Los datos se guardan en el navegador.
-
-Publicar: Settings > Pages > Deploy from a branch > main / (root).
+Misión diaria: flexiones, abdominales, sentadillas (de 25 a 100, +10 por semana) y 15 min de saltos de tijera.
+Domingo de descanso. Los datos se guardan en el navegador.
