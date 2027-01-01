@@ -2,13 +2,27 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Proyecto ARISE</title>
-<meta name="claude:search" content="Proyecto ARISE: reto diario con la rutina de Saitama: flexiones, abdominales, sentadillas y 10 km de carrera. Se anota el avance de cada día y se ve la racha y el historial. Tracker de ejercicio.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&display=swap">
+<meta name="claude:search" content="Proyecto ARISE: reto diario con la rutina de Saitama: flexiones, abdominales, sentadillas y 60 minutos de cardio en casa. Se anota el avance de cada día y se ve la racha y el historial. Tracker de ejercicio.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;700&display=swap">
 <link rel="stylesheet" href="estilos.css"></head><body><main>
 <h1>[ Sistema: Misión diaria ]</h1><p class="sub">Proyecto ARISE</p><small id="st" role="status">Cargando…</small>
 <div id="t-mision">
-<section class="perfil"><div class="top"><b>Cazador: José Daniel | <span id="nivel">Nivel 1</span></b><span class="chip">Rango <span id="rango">E</span></span></div>
+<section class="perfil"><div class="top"><b>Cazador: ESTRADA | <span id="nivel">Nivel 1</span></b><span class="chip">Rango <span id="rango">E</span></span></div>
 <progress id="xp" max="300" value="0"></progress><small id="xpt"></small></section>
+<div id="anillo"><div><b id="total">0%</b><small>Misión de hoy</small></div></div>
+<section class="equipo"><h2>Equipamiento</h2><svg viewBox="0 0 340 390" role="img" aria-label="Personaje con el avance de cada ejercicio">
+<defs><linearGradient id="cu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0dcff"/><stop offset=".5" stop-color="#9a4dff"/><stop offset="1" stop-color="#2d0a63"/></linearGradient></defs>
+<ellipse class="base" cx="170" cy="368" rx="78" ry="13"/><ellipse class="base" cx="170" cy="368" rx="52" ry="8"/>
+<g class="heroe" fill="url(#cu)" stroke="#ead6ff" stroke-width="1.2" stroke-linejoin="round">
+<path d="M170 30l17 10v24l-17 16-17-16V40z"/><path d="M134 92l36-10 36 10-10 50-12 16h-28l-12-16z"/><path d="M152 162h36l8 34-26 12-26-12z"/>
+<path d="M130 96l-16 50-20 52 12 6 28-48 10-46zM210 96l16 50 20 52-12 6-28-48-10-46z"/>
+<path d="M145 200l22 12-6 64-6 82-20 4 6-88zM195 200l-22 12 6 64 6 82 20 4-6-88z"/></g>
+<path d="M158 52h24M148 106l22 10 22-10M170 116v40" stroke="#fff" stroke-width="2" fill="none"/>
+<path class="linea" d="M92 86 H110 L138 112"/><g class="ranura" data-i="f"><rect x="6" y="40" width="80" height="80" rx="4"/><text x="46" y="80" class="ico" id="ef"></text><text x="46" y="108" id="vf">0%</text><text x="46" y="135">FLEXIONES</text></g>
+<path class="linea" d="M268 136 H244 L172 158"/><g class="ranura" data-i="a"><rect x="254" y="90" width="80" height="80" rx="4"/><text x="294" y="130" class="ico" id="ea"></text><text x="294" y="158" id="va">0%</text><text x="294" y="185">ABDOMINALES</text></g>
+<path class="linea" d="M92 244 H110 L142 262"/><g class="ranura" data-i="s"><rect x="6" y="218" width="80" height="80" rx="4"/><text x="46" y="258" class="ico" id="es"></text><text x="46" y="286" id="vs">0%</text><text x="46" y="313">SENTADILLAS</text></g>
+<path class="linea" d="M268 322 H240 L188 332"/><g class="ranura" data-i="c"><rect x="254" y="276" width="80" height="80" rx="4"/><text x="294" y="316" class="ico" id="ec"></text><text x="294" y="344" id="vc">0%</text><text x="294" y="371">CARDIO</text></g>
+</svg></section>
 <section><h2>Misión de entrenamiento</h2><form id="fm" class="f"></form></section>
 <section class="reloj">Tiempo restante: <b id="reloj">--:--:--</b></section>
 <p class="alerta">⚠ Completa las 4 metas antes de medianoche para mantener la racha. Con dolor fuerte, para.</p>
@@ -16,7 +30,7 @@
 <button class="p" id="go" disabled>[ Registrar avance ]</button>
 </div>
 <div id="t-estado" hidden>
-<section><h2>Estadísticas</h2><div class="g"><div><b id="str">10</b><small>Fuerza</small></div><div><b id="vit">10</b><small>Vitalidad</small></div><div><b id="agi">10</b><small>Agilidad</small></div><div><b id="rc">0</b><small>Racha</small></div><div><b id="tt">0</b><small>Días completos</small></div><div><b id="km">0</b><small>Km totales</small></div></div></section>
+<section><h2>Estadísticas</h2><div class="g"><div><b id="str">10</b><small>Fuerza</small></div><div><b id="vit">10</b><small>Vitalidad</small></div><div><b id="agi">10</b><small>Agilidad</small></div><div><b id="rc">0</b><small>Racha</small></div><div><b id="tt">0</b><small>Días completos</small></div><div><b id="km">0</b><small>Min de cardio</small></div></div></section>
 </div>
 <div id="t-registro" hidden><section><h2>Últimos 28 días</h2><div id="cal"></div></section><section><h2>Registro</h2><ul id="h"></ul></section></div>
 <nav><button data-t="mision" class="on">Misión</button><button data-t="estado">Estadísticas</button><button data-t="registro">Historial</button></nav></main>
